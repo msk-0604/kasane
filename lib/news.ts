@@ -17,21 +17,21 @@ type MicroCmsNews = {
 const demoNews: NewsItem[] = [
   {
     id: "demo-1",
-    title: "春のコースのご案内を開始しました",
+    title: "本日の営業について（通常営業）",
     publishedAt: "2026-04-10T09:00:00.000Z",
-    slug: "spring-course",
+    slug: "today-open",
   },
   {
     id: "demo-2",
-    title: "ゴールデンウィーク期間の営業日について",
+    title: "ディナー帯のご予約はお電話でも受付中",
     publishedAt: "2026-04-01T09:00:00.000Z",
-    slug: "gw-schedule",
+    slug: "dinner-phone-reserve",
   },
   {
     id: "demo-3",
-    title: "記念日向けペアリングのご予約受付中",
+    title: "Instagramで最新メニュー情報を更新しています",
     publishedAt: "2026-03-20T09:00:00.000Z",
-    slug: "anniversary-pairing",
+    slug: "instagram-updates",
   },
 ];
 

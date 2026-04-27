@@ -21,10 +21,19 @@ const sceneItems = [
   { title: "大切な会食に", text: "落ち着きのある空間で、丁寧に向き合うひととき。" },
 ];
 
+const trustPoints = [
+  "三宮駅徒歩1分",
+  "Google評価 4.2",
+  "和風出汁パスタ",
+  "一人でも入りやすい",
+  "ランチ・ディナー対応",
+];
+
 const reservePoints = [
   "予約はInstagram DMまたはお電話で受付",
   "電話予約はディナー帯（17:00〜21:00）のみ対応",
-  "カウンター席でお一人さまのご来店も歓迎",
+  "ランチは混雑しやすいため早めの来店がおすすめ",
+  "迷ったらInstagramから気軽にお問い合わせ可能",
 ];
 
 function formatDate(dateString: string): string {
@@ -52,7 +61,7 @@ export default async function Home() {
       streetAddress: "中央区三宮町1-8-1 さんプラザB1F",
     },
     telephone: "078-977-8898",
-    url: "https://kasane-kobe-demo.vercel.app",
+    url: "https://kasane-mu.vercel.app/",
     areaServed: "神戸",
     aggregateRating: {
       "@type": "AggregateRating",
@@ -90,19 +99,38 @@ export default async function Home() {
         <section className="hero container" data-animate>
           <div className="hero-copy">
             <p className="eyebrow">kobe / quiet dining</p>
-            <h1>和風出汁が重なる、湯気まで美しい一皿。</h1>
+            <h1>三宮駅徒歩1分。和風出汁で味わう、湯気まで美しい生パスタ。</h1>
             <p>
               三宮駅徒歩1分、洋麺店 KASANe。
               <br />
               ランチもディナーも、静かに整う時間を。
             </p>
             <p className="hero-note">和モダン / 余白 / 静けさ</p>
-            <p className="hero-rating">Google評価 4.2 ・ 三宮駅 徒歩1分</p>
+            <ul className="hero-facts">
+              <li>三宮駅徒歩1分</li>
+              <li>Google評価4.2</li>
+              <li>11:00〜16:00 / 17:00〜21:00</li>
+            </ul>
             <div className="hero-cta" id="reserve">
-              <a href="https://www.instagram.com/kasane_kobe" target="_blank" rel="noreferrer">
-                ご予約はこちら
+              <a
+                href="https://www.instagram.com/kasane_kobe"
+                target="_blank"
+                rel="noreferrer"
+                data-cta="instagram-reservation"
+              >
+                Instagramで予約
               </a>
-              <a href="#access">店舗情報を見る</a>
+              <a href="tel:0789778898" data-cta="phone-call">
+                電話する
+              </a>
+              <a
+                href="https://maps.google.com/?q=兵庫県神戸市中央区三宮町1-8-1"
+                target="_blank"
+                rel="noreferrer"
+                data-cta="google-map"
+              >
+                地図を見る
+              </a>
             </div>
           </div>
           <div className="hero-image-wrap">
@@ -114,6 +142,17 @@ export default async function Home() {
               sizes="(max-width: 768px) 100vw, 48vw"
               className="hero-image"
             />
+          </div>
+        </section>
+
+        <section className="trust container" data-animate>
+          <p className="section-title">Reason</p>
+          <div className="trust-grid">
+            {trustPoints.map((point) => (
+              <article key={point}>
+                <p className="serif">{point}</p>
+              </article>
+            ))}
           </div>
         </section>
 
@@ -198,10 +237,17 @@ export default async function Home() {
               </ul>
             </div>
             <div className="reserve-actions">
-              <a href="https://www.instagram.com/kasane_kobe" target="_blank" rel="noreferrer">
+              <a
+                href="https://www.instagram.com/kasane_kobe"
+                target="_blank"
+                rel="noreferrer"
+                data-cta="instagram-reservation"
+              >
                 Instagramで予約する
               </a>
-              <a href="tel:078-000-0000">電話で予約する</a>
+              <a href="tel:0789778898" data-cta="phone-call">
+                電話で問い合わせる
+              </a>
             </div>
           </div>
         </section>
@@ -216,6 +262,15 @@ export default async function Home() {
               </li>
             ))}
           </ul>
+          <a
+            className="news-instagram-link"
+            href="https://www.instagram.com/kasane_kobe"
+            target="_blank"
+            rel="noreferrer"
+            data-cta="instagram-reservation"
+          >
+            最新情報はInstagramで見る
+          </a>
         </section>
 
         <section className="access container" id="access" data-animate>
@@ -224,11 +279,24 @@ export default async function Home() {
             <div>
               <p className="shop-name serif">洋麺店 KASANe</p>
               <p>〒650-0021 兵庫県神戸市中央区三宮町1-8-1 さんプラザB1F</p>
-              <p>TEL 078-977-8898</p>
+              <p>三宮駅 徒歩1分 / さんプラザB1F</p>
+              <p>雨の日でもアクセスしやすい立地です。</p>
+              <p>
+                TEL{" "}
+                <a href="tel:0789778898" className="inline-link" data-cta="phone-call">
+                  078-977-8898
+                </a>
+              </p>
               <p>11:00〜16:00（ランチ） / 17:00〜21:00（ディナー）</p>
               <p>定休日 正月</p>
             </div>
-            <a href="https://maps.google.com/?q=兵庫県神戸市中央区三宮町1-8-1" target="_blank" rel="noreferrer">
+            <a
+              className="access-map-button"
+              href="https://maps.google.com/?q=兵庫県神戸市中央区三宮町1-8-1"
+              target="_blank"
+              rel="noreferrer"
+              data-cta="google-map"
+            >
               Google Mapで見る
             </a>
           </div>
@@ -238,7 +306,12 @@ export default async function Home() {
       <footer className="footer">
         <div className="container">
           <p>© 洋麺店 KASANe</p>
-          <a href="https://www.instagram.com/kasane_kobe" target="_blank" rel="noreferrer">
+          <a
+            href="https://www.instagram.com/kasane_kobe"
+            target="_blank"
+            rel="noreferrer"
+            data-cta="instagram-footer"
+          >
             Instagram
           </a>
         </div>

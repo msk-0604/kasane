@@ -16,17 +16,33 @@ const notoSerif = Noto_Serif_JP({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://kasane-kobe-demo.vercel.app"),
-  title: "洋麺店 KASANe | 三宮駅徒歩1分の和風出汁パスタ",
+  title: "洋麺店 KASANe｜三宮駅徒歩1分の和風出汁パスタ",
   description:
-    "洋麺店 KASANe は三宮駅徒歩1分。和風出汁が香るスープ系パスタと落ち着いたカウンター席で、神戸のランチ・ディナーをゆったり楽しめます。",
+    "神戸・三宮の洋麺店 KASANe。和風出汁を活かしたスープ系パスタを、ランチ・ディナーで楽しめます。Instagram予約・電話予約に対応。",
   keywords: ["神戸 レストラン", "神戸 デート", "神戸 ディナー", "三宮 パスタ"],
   openGraph: {
-    title: "洋麺店 KASANe | 三宮駅徒歩1分の和風出汁パスタ",
+    title: "洋麺店 KASANe｜三宮駅徒歩1分の和風出汁パスタ",
     description:
-      "和風出汁の余韻が広がるスープパスタを、三宮駅徒歩1分で。ランチからディナーまで楽しめる洋麺店 KASANe。",
-    url: "https://kasane-kobe-demo.vercel.app",
+      "神戸・三宮の洋麺店 KASANe。和風出汁を活かしたスープ系パスタを、ランチ・ディナーで楽しめます。Instagram予約・電話予約に対応。",
+    url: "https://kasane-mu.vercel.app/",
+    siteName: "洋麺店 KASANe",
+    images: [
+      {
+        url: "/ogp.jpg",
+        width: 1200,
+        height: 630,
+        alt: "洋麺店 KASANe",
+      },
+    ],
     locale: "ja_JP",
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "洋麺店 KASANe｜三宮駅徒歩1分の和風出汁パスタ",
+    description:
+      "神戸・三宮の洋麺店 KASANe。和風出汁を活かしたスープ系パスタを、ランチ・ディナーで楽しめます。Instagram予約・電話予約に対応。",
+    images: ["/ogp.jpg"],
   },
 };
 
