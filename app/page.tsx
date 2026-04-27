@@ -5,9 +5,9 @@ import { ScrollAnimations } from "@/components/scroll-animations";
 import { getNews } from "@/lib/news";
 
 const menuPhotos = [
-  "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=1400&q=80",
-  "https://images.unsplash.com/photo-1556761223-4c4282c73f77?auto=format&fit=crop&w=1400&q=80",
-  "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=1400&q=80",
+  "/images/pasta-hero.png",
+  "/images/pasta-ikura.png",
+  "/images/pasta-carbonara.png",
 ];
 
 const interiorPhotos = [
