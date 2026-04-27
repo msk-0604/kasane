@@ -15,13 +15,13 @@ const notoSerif = Noto_Serif_JP({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://kasane-kobe-demo.vercel.app"),
-  title: "洋麺店 KASANe｜三宮駅徒歩1分の和風出汁パスタ",
+  metadataBase: new URL("https://kasane-mu.vercel.app/"),
+  title: "洋麺店 KASANe｜三宮駅徒歩1分の生パスタ専門店",
   description:
     "神戸・三宮の洋麺店 KASANe。和風出汁を活かしたスープ系パスタを、ランチ・ディナーで楽しめます。Instagram予約・電話予約に対応。",
   keywords: ["神戸 レストラン", "神戸 デート", "神戸 ディナー", "三宮 パスタ"],
   openGraph: {
-    title: "洋麺店 KASANe｜三宮駅徒歩1分の和風出汁パスタ",
+    title: "洋麺店 KASANe｜三宮駅徒歩1分の生パスタ専門店",
     description:
       "神戸・三宮の洋麺店 KASANe。和風出汁を活かしたスープ系パスタを、ランチ・ディナーで楽しめます。Instagram予約・電話予約に対応。",
     url: "https://kasane-mu.vercel.app/",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "洋麺店 KASANe｜三宮駅徒歩1分の和風出汁パスタ",
+    title: "洋麺店 KASANe｜三宮駅徒歩1分の生パスタ専門店",
     description:
       "神戸・三宮の洋麺店 KASANe。和風出汁を活かしたスープ系パスタを、ランチ・ディナーで楽しめます。Instagram予約・電話予約に対応。",
     images: ["/ogp.jpg"],

@@ -24,9 +24,8 @@ const sceneItems = [
 const trustPoints = [
   "三宮駅徒歩1分",
   "Google評価 4.2",
-  "和風出汁パスタ",
-  "一人でも入りやすい",
   "ランチ・ディナー対応",
+  "Instagram予約対応",
 ];
 
 const reservePoints = [
@@ -99,11 +98,13 @@ export default async function Home() {
         <section className="hero container" data-animate>
           <div className="hero-copy">
             <p className="eyebrow">kobe / quiet dining</p>
-            <h1>三宮駅徒歩1分。和風出汁で味わう、湯気まで美しい生パスタ。</h1>
-            <p>
-              三宮駅徒歩1分、洋麺店 KASANe。
+            <h1>
+              三宮駅徒歩1分。
               <br />
-              ランチもディナーも、静かに整う時間を。
+              和風出汁で味わう、生パスタ専門店。
+            </h1>
+            <p>
+              湯気まで美しい、出汁が重なる一皿を。
             </p>
             <p className="hero-note">和モダン / 余白 / 静けさ</p>
             <ul className="hero-facts">
@@ -116,18 +117,18 @@ export default async function Home() {
                 href="https://www.instagram.com/kasane_kobe"
                 target="_blank"
                 rel="noreferrer"
-                data-cta="instagram-reservation"
+                data-cta="instagram"
               >
                 Instagramで予約
               </a>
-              <a href="tel:0789778898" data-cta="phone-call">
+              <a href="tel:0789778898" data-cta="phone">
                 電話する
               </a>
               <a
                 href="https://maps.google.com/?q=兵庫県神戸市中央区三宮町1-8-1"
                 target="_blank"
                 rel="noreferrer"
-                data-cta="google-map"
+                data-cta="map"
               >
                 地図を見る
               </a>
@@ -241,12 +242,12 @@ export default async function Home() {
                 href="https://www.instagram.com/kasane_kobe"
                 target="_blank"
                 rel="noreferrer"
-                data-cta="instagram-reservation"
+                data-cta="instagram"
               >
                 Instagramで予約する
               </a>
-              <a href="tel:0789778898" data-cta="phone-call">
-                電話で問い合わせる
+              <a href="tel:0789778898" data-cta="phone">
+                電話する
               </a>
             </div>
           </div>
@@ -267,9 +268,21 @@ export default async function Home() {
             href="https://www.instagram.com/kasane_kobe"
             target="_blank"
             rel="noreferrer"
-            data-cta="instagram-reservation"
+            data-cta="instagram"
           >
-            最新情報はInstagramで見る
+            Instagramを見る
+          </a>
+        </section>
+
+        <section className="instagram-promo container" data-animate>
+          <p>最新情報はInstagramで更新中</p>
+          <a
+            href="https://www.instagram.com/kasane_kobe"
+            target="_blank"
+            rel="noreferrer"
+            data-cta="instagram"
+          >
+            Instagramを見る
           </a>
         </section>
 
@@ -283,7 +296,7 @@ export default async function Home() {
               <p>雨の日でもアクセスしやすい立地です。</p>
               <p>
                 TEL{" "}
-                <a href="tel:0789778898" className="inline-link" data-cta="phone-call">
+                <a href="tel:0789778898" className="inline-link" data-cta="phone">
                   078-977-8898
                 </a>
               </p>
@@ -295,9 +308,12 @@ export default async function Home() {
               href="https://maps.google.com/?q=兵庫県神戸市中央区三宮町1-8-1"
               target="_blank"
               rel="noreferrer"
-              data-cta="google-map"
+              data-cta="map"
             >
               Google Mapで見る
+            </a>
+            <a className="access-phone-button" href="tel:0789778898" data-cta="phone">
+              電話する
             </a>
           </div>
         </section>
@@ -310,9 +326,9 @@ export default async function Home() {
             href="https://www.instagram.com/kasane_kobe"
             target="_blank"
             rel="noreferrer"
-            data-cta="instagram-footer"
+            data-cta="instagram"
           >
-            Instagram
+            最新情報はInstagramで更新中 / Instagramを見る
           </a>
         </div>
       </footer>
